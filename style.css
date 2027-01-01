@@ -41,8 +41,7 @@ justify-content: space-between;
     align-items: center;
     text-align: center;  
     background-image:
-    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url('1.jpeg');
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('1.jpeg');
 }
 
 h1, p {
